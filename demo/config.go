@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"time"
 
-	atlasgrpc "github.com/ISeekFree/AtlasGo/integrations/grpc"
-	atlasmongo "github.com/ISeekFree/AtlasGo/integrations/mongo"
-	atlasredis "github.com/ISeekFree/AtlasGo/integrations/redis"
+	atlasgrpc "github.com/ISeekFree/Atlas-Go/integrations/grpc"
+	atlasmongo "github.com/ISeekFree/Atlas-Go/integrations/mongo"
+	atlasredis "github.com/ISeekFree/Atlas-Go/integrations/redis"
 )
 
 type Config struct {

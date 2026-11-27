@@ -3,7 +3,7 @@ package atlasgrpc
 import (
 	"strings"
 
-	"github.com/ISeekFree/AtlasGo/web"
+	"github.com/ISeekFree/Atlas-Go/web"
 	"google.golang.org/grpc/metadata"
 )
 

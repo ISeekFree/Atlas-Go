@@ -1,9 +1,9 @@
-module github.com/ISeekFree/AtlasGo/integrations/grpc
+module github.com/ISeekFree/Atlas-Go/integrations/grpc
 
 go 1.23.0
 
 require (
-	github.com/ISeekFree/AtlasGo v0.1.0
+	github.com/ISeekFree/Atlas-Go v0.1.0
 	google.golang.org/grpc v1.67.1
 	gopkg.in/yaml.v3 v3.0.1
 )
@@ -50,7 +50,7 @@ require (
 )
 
 replace (
-	github.com/ISeekFree/AtlasGo => ../..
+	github.com/ISeekFree/Atlas-Go => ../..
 	// grpc-go's xDS dependency graph still references the pre-split module;
 	// use its post-split empty parent so it cannot overlap the api/rpc modules.
 	google.golang.org/genproto => google.golang.org/genproto v0.0.0-20230526161137-0005af68ea54

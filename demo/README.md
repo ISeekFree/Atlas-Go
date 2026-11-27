@@ -1,6 +1,6 @@
 # AtlasGo demo
 
-This demo validates the SDK using the public `github.com/ISeekFree/AtlasGo` module paths. Its `go.mod` uses local `replace` directives so contributors always exercise the current checkout; consumers should install the GitHub modules directly.
+This demo validates the SDK using the public `github.com/ISeekFree/Atlas-Go` module paths. Its `go.mod` uses local `replace` directives so contributors always exercise the current checkout; consumers should install the GitHub modules directly.
 
 The examples use `@latest`; for the first release, publish the root `v0.1.0` tag and the prefixed integration tags (`integrations/mongo/v0.1.0`, `integrations/redis/v0.1.0`, and `integrations/grpc/v0.1.0`) before running these commands.
 
@@ -45,7 +45,7 @@ token, _ := auth.NewJWTCodec([]byte(defaultDemoJWTSecret)).Encode(map[string]any
 In another project:
 
 ```bash
-go get github.com/ISeekFree/AtlasGo@latest
+go get github.com/ISeekFree/Atlas-Go@latest
 ```
 
 Then install the Gin middleware:
@@ -76,7 +76,7 @@ sdk := web.New(web.Options{
 Add only when the project needs MongoDB:
 
 ```bash
-go get github.com/ISeekFree/AtlasGo/integrations/mongo@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/mongo@latest
 ```
 
 Use `mongo.LoadConfig("config.yaml")` to read the integrating project's `framework.mongo` section; see [config.yaml](config.yaml) for a single-cluster, multi-database example. Register entities in Go, then keep the returned registry in your application container:
@@ -121,7 +121,7 @@ registry, err := mongo.Connect(ctx, mongo.Options{
 Add only when the project needs Redis:
 
 ```bash
-go get github.com/ISeekFree/AtlasGo/integrations/redis@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/redis@latest
 ```
 
 Use `redis.LoadConfig("config.yaml")`, then pass the result to `redis.NewClient`. The `framework.redis` section supports host, port, database, credentials, key prefix, common timeouts, and Java-style pool settings:
@@ -139,7 +139,7 @@ if config.IsEnabled() {
 Add only when the project needs gRPC:
 
 ```bash
-go get github.com/ISeekFree/AtlasGo/integrations/grpc@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/grpc@latest
 ```
 
 `atlasgrpc.LoadConfig("config.yaml")` reads `framework.grpc.server` and all named entries under `framework.grpc.client.channels`. The demo defines `local`, `account-service`, and `order-service`; connections are created lazily when their names are requested:

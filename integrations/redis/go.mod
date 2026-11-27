@@ -1,4 +1,4 @@
-module github.com/ISeekFree/AtlasGo/integrations/redis
+module github.com/ISeekFree/Atlas-Go/integrations/redis
 
 go 1.23.0
 

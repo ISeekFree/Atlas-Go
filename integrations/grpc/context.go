@@ -3,7 +3,7 @@ package atlasgrpc
 import (
 	"context"
 
-	"github.com/ISeekFree/AtlasGo/web"
+	"github.com/ISeekFree/Atlas-Go/web"
 )
 
 const (

@@ -1,12 +1,12 @@
-module github.com/ISeekFree/AtlasGo/demo
+module github.com/ISeekFree/Atlas-Go/demo
 
 go 1.23.0
 
 require (
-	github.com/ISeekFree/AtlasGo v0.1.0
-	github.com/ISeekFree/AtlasGo/integrations/grpc v0.1.0
-	github.com/ISeekFree/AtlasGo/integrations/mongo v0.1.0
-	github.com/ISeekFree/AtlasGo/integrations/redis v0.1.0
+	github.com/ISeekFree/Atlas-Go v0.1.0
+	github.com/ISeekFree/Atlas-Go/integrations/grpc v0.1.0
+	github.com/ISeekFree/Atlas-Go/integrations/mongo v0.1.0
+	github.com/ISeekFree/Atlas-Go/integrations/redis v0.1.0
 	github.com/gin-gonic/gin v1.10.1
 	github.com/redis/go-redis/v9 v9.6.1
 	go.mongodb.org/mongo-driver v1.17.9
@@ -53,10 +53,10 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace github.com/ISeekFree/AtlasGo => ..
+replace github.com/ISeekFree/Atlas-Go => ..
 
-replace github.com/ISeekFree/AtlasGo/integrations/grpc => ../integrations/grpc
+replace github.com/ISeekFree/Atlas-Go/integrations/grpc => ../integrations/grpc
 
-replace github.com/ISeekFree/AtlasGo/integrations/mongo => ../integrations/mongo
+replace github.com/ISeekFree/Atlas-Go/integrations/mongo => ../integrations/mongo
 
-replace github.com/ISeekFree/AtlasGo/integrations/redis => ../integrations/redis
+replace github.com/ISeekFree/Atlas-Go/integrations/redis => ../integrations/redis

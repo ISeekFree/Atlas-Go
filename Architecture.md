@@ -4,7 +4,7 @@
 
 - Runtime target: Go 1.23.
 - Web framework: Gin.
-- Module root: `github.com/ISeekFree/AtlasGo`.
+- Module root: `github.com/ISeekFree/Atlas-Go`.
 - Optional integrations are separate Go modules under `integrations/` so consumers only add the dependencies they use.
 
 ## Modules
@@ -63,7 +63,7 @@ MongoDB and Redis are not imported by the core module:
 - Entity-level `CompoundIndex` is the Go counterpart of Morphia `@Indexes`; it preserves key order/direction and supports unique, sparse, hidden, and TTL options.
 - `integrations/redis` exposes `LoadConfig`, `NewClient`, and `KeyBuilder`; `framework.redis` maps Java-style timeout and pool settings to go-redis.
 
-Consumers add these modules only when needed from `github.com/ISeekFree/AtlasGo/integrations/...`. Local `replace` directives are reserved for development inside this repository.
+Consumers add these modules only when needed from `github.com/ISeekFree/Atlas-Go/integrations/...`. Local `replace` directives are reserved for development inside this repository.
 
 ## gRPC Flow
 

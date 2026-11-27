@@ -1,4 +1,4 @@
-module github.com/ISeekFree/AtlasGo/integrations/mongo
+module github.com/ISeekFree/Atlas-Go/integrations/mongo
 
 go 1.23.0
 

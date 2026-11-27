@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	atlasmongo "github.com/ISeekFree/AtlasGo/integrations/mongo"
-	atlasredis "github.com/ISeekFree/AtlasGo/integrations/redis"
+	atlasmongo "github.com/ISeekFree/Atlas-Go/integrations/mongo"
+	atlasredis "github.com/ISeekFree/Atlas-Go/integrations/redis"
 )
 
 const (

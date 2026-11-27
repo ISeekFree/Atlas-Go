@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/ISeekFree/AtlasGo/common"
+	"github.com/ISeekFree/Atlas-Go/common"
 	"github.com/gin-gonic/gin"
 )
 

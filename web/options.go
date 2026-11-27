@@ -3,7 +3,7 @@ package web
 import (
 	"time"
 
-	"github.com/ISeekFree/AtlasGo/common"
+	"github.com/ISeekFree/Atlas-Go/common"
 	"github.com/gin-gonic/gin"
 )
 

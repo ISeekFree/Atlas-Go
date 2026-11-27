@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ISeekFree/AtlasGo/auth"
+	"github.com/ISeekFree/Atlas-Go/auth"
 	"github.com/gin-gonic/gin"
 )
 

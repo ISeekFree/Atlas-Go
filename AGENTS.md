@@ -6,11 +6,11 @@ This is the canonical coding-agent guide for the repository. Read [Architecture.
 
 | Path | Go module | Responsibility |
 | --- | --- | --- |
-| `.` | `github.com/ISeekFree/AtlasGo` | `common`, auth contracts, Gin context/auth/CORS/response middleware. |
-| `integrations/mongo` | `github.com/ISeekFree/AtlasGo/integrations/mongo` | MongoDB configuration, cluster/datastore registry, entity routing, indexes, and CRUD. |
-| `integrations/redis` | `github.com/ISeekFree/AtlasGo/integrations/redis` | Redis configuration, client creation, pool mapping, and key prefixes. |
-| `integrations/grpc` | `github.com/ISeekFree/AtlasGo/integrations/grpc` | gRPC configuration, named channels, and identity context helpers. |
-| `demo` | `github.com/ISeekFree/AtlasGo/demo` | Local integration example and validation only. |
+| `.` | `github.com/ISeekFree/Atlas-Go` | `common`, auth contracts, Gin context/auth/CORS/response middleware. |
+| `integrations/mongo` | `github.com/ISeekFree/Atlas-Go/integrations/mongo` | MongoDB configuration, cluster/datastore registry, entity routing, indexes, and CRUD. |
+| `integrations/redis` | `github.com/ISeekFree/Atlas-Go/integrations/redis` | Redis configuration, client creation, pool mapping, and key prefixes. |
+| `integrations/grpc` | `github.com/ISeekFree/Atlas-Go/integrations/grpc` | gRPC configuration, named channels, and identity context helpers. |
+| `demo` | `github.com/ISeekFree/Atlas-Go/demo` | Local integration example and validation only. |
 
 ## Non-Negotiable Boundaries
 

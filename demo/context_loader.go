@@ -4,8 +4,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ISeekFree/AtlasGo/auth"
-	"github.com/ISeekFree/AtlasGo/web"
+	"github.com/ISeekFree/Atlas-Go/auth"
+	"github.com/ISeekFree/Atlas-Go/web"
 )
 
 // defaultDemoJWTSecret keeps the demo runnable; production overrides it with

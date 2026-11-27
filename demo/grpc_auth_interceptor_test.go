@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ISeekFree/AtlasGo/auth"
-	atlasgrpc "github.com/ISeekFree/AtlasGo/integrations/grpc"
-	"github.com/ISeekFree/AtlasGo/web"
+	"github.com/ISeekFree/Atlas-Go/auth"
+	atlasgrpc "github.com/ISeekFree/Atlas-Go/integrations/grpc"
+	"github.com/ISeekFree/Atlas-Go/web"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"

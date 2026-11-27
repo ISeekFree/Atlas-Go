@@ -3,8 +3,8 @@ package main
 import (
 	"context"
 
-	demov1 "github.com/ISeekFree/AtlasGo/demo/gen/demo/v1"
-	atlasgrpc "github.com/ISeekFree/AtlasGo/integrations/grpc"
+	demov1 "github.com/ISeekFree/Atlas-Go/demo/gen/demo/v1"
+	atlasgrpc "github.com/ISeekFree/Atlas-Go/integrations/grpc"
 )
 
 type demoServiceServer struct {

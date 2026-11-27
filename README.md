@@ -8,13 +8,13 @@ Go + Gin SDK for Atlas-style WebMVC services. It mirrors the Java `atlas-sdk-web
 - Optional integrations as separate modules: MongoDB with cluster/datastore/entity routing and auto-index, Redis with YAML pool mapping, and gRPC with multiple named service channels.
 - Local demo project with one combined `config.yaml` for SDK validation and integration examples.
 
-The SDK source is hosted at [github.com/ISeekFree/AtlasGo](https://github.com/ISeekFree/AtlasGo). After the initial `v0.1.0` release tags are pushed, consumers can install the core SDK or only the optional integration modules they need:
+The SDK source is hosted at [github.com/ISeekFree/Atlas-Go](https://github.com/ISeekFree/Atlas-Go). After the initial `v0.1.0` release tags are pushed, consumers can install the core SDK or only the optional integration modules they need:
 
 ```bash
-go get github.com/ISeekFree/AtlasGo@latest
-go get github.com/ISeekFree/AtlasGo/integrations/mongo@latest
-go get github.com/ISeekFree/AtlasGo/integrations/redis@latest
-go get github.com/ISeekFree/AtlasGo/integrations/grpc@latest
+go get github.com/ISeekFree/Atlas-Go@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/mongo@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/redis@latest
+go get github.com/ISeekFree/Atlas-Go/integrations/grpc@latest
 ```
 
 The repository uses nested Go modules. For a release, tag the root module as `v0.1.0` and each optional module with its directory prefix (`integrations/mongo/v0.1.0`, `integrations/redis/v0.1.0`, and `integrations/grpc/v0.1.0`). The gRPC module requires the matching root tag.
@@ -23,11 +23,11 @@ The repository uses nested Go modules. For a release, tag the root module as `v0
 
 | Path | Go module | Role |
 | --- | --- | --- |
-| `.` | `github.com/ISeekFree/AtlasGo` | Core SDK: common DTOs/errors, auth, and Gin middleware. |
-| `integrations/mongo` | `github.com/ISeekFree/AtlasGo/integrations/mongo` | MongoDB config loader, registry, entity routing/indexes, and generic CRUD. |
-| `integrations/redis` | `github.com/ISeekFree/AtlasGo/integrations/redis` | Redis config loader, client options mapping, and key builder. |
-| `integrations/grpc` | `github.com/ISeekFree/AtlasGo/integrations/grpc` | gRPC config loader, named channels, metadata keys, and identity context helpers. Auth interceptors are business-owned. |
-| `demo` | `github.com/ISeekFree/AtlasGo/demo` | Local validation app and integration guide. |
+| `.` | `github.com/ISeekFree/Atlas-Go` | Core SDK: common DTOs/errors, auth, and Gin middleware. |
+| `integrations/mongo` | `github.com/ISeekFree/Atlas-Go/integrations/mongo` | MongoDB config loader, registry, entity routing/indexes, and generic CRUD. |
+| `integrations/redis` | `github.com/ISeekFree/Atlas-Go/integrations/redis` | Redis config loader, client options mapping, and key builder. |
+| `integrations/grpc` | `github.com/ISeekFree/Atlas-Go/integrations/grpc` | gRPC config loader, named channels, metadata keys, and identity context helpers. Auth interceptors are business-owned. |
+| `demo` | `github.com/ISeekFree/Atlas-Go/demo` | Local validation app and integration guide. |
 
 ## Integration And Configuration Model
 

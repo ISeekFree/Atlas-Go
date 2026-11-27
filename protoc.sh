@@ -50,9 +50,9 @@ fi
 protoc \
 	--proto_path=proto \
 	--go_out=. \
-	--go_opt=module=github.com/ISeekFree/AtlasGo/demo \
+	--go_opt=module=github.com/ISeekFree/Atlas-Go/demo \
 	--go-grpc_out=. \
-	--go-grpc_opt=module=github.com/ISeekFree/AtlasGo/demo \
+	--go-grpc_opt=module=github.com/ISeekFree/Atlas-Go/demo \
 	"${proto_files[@]}"
 
 echo "generated Go protobuf code for ${#proto_files[@]} proto file(s)"
